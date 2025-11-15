@@ -141,7 +141,6 @@
     (ok true)
   )
 )
-
 ;; IP Asset Management
 (define-public (register-ip-asset
     (title (string-ascii 200))
