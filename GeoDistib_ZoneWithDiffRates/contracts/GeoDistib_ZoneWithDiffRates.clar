@@ -61,7 +61,6 @@
     total-revenue: uint
   }
 )
-
 ;; Licenses issued for IP in specific zones
 (define-map licenses
   { license-id: uint }
