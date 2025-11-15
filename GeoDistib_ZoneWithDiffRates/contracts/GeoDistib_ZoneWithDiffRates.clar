@@ -306,7 +306,6 @@
     (ok new-license-id)
   )
 )
-
 ;; Record license usage
 (define-public (record-usage
     (license-id uint)
