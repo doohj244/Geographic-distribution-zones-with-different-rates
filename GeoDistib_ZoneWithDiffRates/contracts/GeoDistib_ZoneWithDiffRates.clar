@@ -222,7 +222,6 @@
 (define-private (calculate-zone-price (base-price uint) (zone-multiplier uint))
   (/ (* base-price zone-multiplier) u100)
 )
-
 ;; Purchase License for IP in specific zone
 (define-public (purchase-license
     (ip-id uint)
