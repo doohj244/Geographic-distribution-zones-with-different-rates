@@ -35,7 +35,6 @@
     created-by: principal
   }
 )
-
 ;; IP Assets
 (define-map ip-assets
   { ip-id: uint }
